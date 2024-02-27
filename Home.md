@@ -14,7 +14,8 @@ Releasing the plugin to a local Artifactory server for testing involves using
 the "Set Me Up" button from Artifactory's web UI to obtain the new Maven settings 
 file: .m2/settings.  Then temporarily update the distributionManagement in 
 the parent POM to be similar to the following (make sure the ids correspond 
-to the ids in settings).  Only then should mvn deploy be run.
+to the ids in settings).  Only then should "mvn -Dmaven.test.failure.ignore=true deploy" be run.
+
   
   <distributionManagement>
     <repository>
